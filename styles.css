@@ -11,6 +11,25 @@ body {
     color: #202124;
     line-height: 1.6;
     font-size: 14px;
+    /* テキスト選択を確実に有効化 */
+    user-select: text;
+    -webkit-user-select: text;
+    -moz-user-select: text;
+    -ms-user-select: text;
+}
+
+/* 入力フィールドとテキストエリアでのテキスト選択を強制的に有効化 */
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="url"],
+input[type="search"],
+textarea {
+    user-select: text !important;
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+    pointer-events: auto !important;
 }
 
 /* カラー変数 */
@@ -272,6 +291,12 @@ body {
     font-family: inherit;
     transition: border-color 0.2s ease;
     resize: vertical;
+    /* テキスト選択とコピーペーストを確実に有効化 */
+    user-select: text;
+    -webkit-user-select: text;
+    -moz-user-select: text;
+    -ms-user-select: text;
+    pointer-events: auto;
 }
 
 .form-input:focus,
@@ -498,9 +523,44 @@ body {
 
 .post-content {
     line-height: 1.6;
-    white-space: pre-wrap;
     color: var(--text-color);
     margin-bottom: 0.75rem;
+}
+
+.post-text {
+    line-height: 1.7;
+    word-wrap: break-word;
+}
+
+.post-text p {
+    margin-bottom: 1rem;
+}
+
+.post-text p:last-child {
+    margin-bottom: 0;
+}
+
+.post-text strong {
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.post-text .hashtag {
+    background: linear-gradient(135deg, var(--secondary-color), var(--accent-color));
+    color: white;
+    padding: 0.2rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-block;
+    margin: 0 2px;
+    transition: all 0.2s ease;
+}
+
+.post-text .hashtag:hover {
+    transform: scale(1.05);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
 }
 
 /* ハッシュタグ */

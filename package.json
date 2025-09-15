@@ -2,12 +2,12 @@
   "name": "buzz-nyan",
   "version": "1.0.0",
   "description": "AI-powered social media post generation tool",
-  "main": "index.html",
+  "type": "module",
   "scripts": {
-    "start": "python3 -m http.server 8000",
-    "dev": "python3 -m http.server 8000",
-    "build": "echo 'No build step required for static site'",
-    "deploy": "echo 'Ready for deployment to static hosting platforms'"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build"
   },
   "keywords": [
     "social-media",
@@ -26,10 +26,12 @@
   },
   "homepage": "https://buzz-nyan.vercel.app",
   "engines": {
-    "node": ">=14.0.0"
+    "node": ">=18.0.0"
   },
-  "devDependencies": {},
-  "dependencies": {},
+  "devDependencies": {
+    "terser": "^5.44.0",
+    "vite": "^5.0.0"
+  },
   "browserslist": [
     "> 1%",
     "last 2 versions",
