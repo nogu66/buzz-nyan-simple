@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buzz Nyan - ソーシャルメディア投稿生成ツール</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@300;400;500;600&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- ヘッダー -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="app-title" data-i18n="title">
+                    <span class="material-icons">auto_awesome</span>
+                    Buzz Nyan
+                </h1>
+                <p class="app-subtitle" data-i18n="subtitle">AIを活用したソーシャルメディア投稿生成ツール</p>
+            </div>
+            <div class="language-selector">
+                <select id="languageSelect">
+                    <option value="en">English</option>
+                    <option value="ja">日本語</option>
+                </select>
+            </div>
+        </header>
+
+        <!-- メインコンテンツ -->
+        <main class="main-content">
+            <!-- プロンプト管理セクション -->
+            <section class="prompt-section card">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="material-icons">description</span>
+                        <span data-i18n="prompt_management">プロンプト管理</span>
+                    </h2>
+                </div>
+                
+                <div class="prompt-controls">
+                    <div class="file-upload-area">
+                        <input type="file" id="promptFile" accept=".txt,.md" class="file-input">
+                        <label for="promptFile" class="file-upload-label">
+                            <span class="material-icons">upload_file</span>
+                            <span data-i18n="upload_prompt">プロンプトファイルをアップロード</span>
+                        </label>
+                    </div>
+                    
+                    <div class="prompt-selector">
+                        <label for="promptSelect" class="select-label" data-i18n="prompt_select">使用するプロンプト:</label>
+                        <select id="promptSelect" class="prompt-select">
+                            <option value="default" data-i18n="default_sns_thread">デフォルト (SNSスレッド投稿)</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="prompt-preview">
+                    <h3 class="preview-title" data-i18n="prompt_preview">プロンプトプレビュー</h3>
+                    <div id="promptPreview" class="prompt-content"></div>
+                </div>
+            </section>
+
+            <!-- 生成設定セクション -->
+            <section class="generation-section card">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="material-icons">tune</span>
+                        <span data-i18n="generation_settings">生成設定</span>
+                    </h2>
+                </div>
+                
+                <div class="generation-form">
+                    <div class="form-group">
+                        <label for="apiKey" class="form-label" data-i18n="api_key_label">Gemini API キー:</label>
+                        <input type="password" id="apiKey" class="form-input" data-i18n-placeholder="api_key_placeholder">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="userInput" class="form-label" data-i18n="user_input_label">ユーザー入力:</label>
+                        <textarea id="userInput" class="form-textarea" rows="8" data-i18n-placeholder="user_input_placeholder"></textarea>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button id="generateBtn" class="btn btn-primary">
+                            <span class="material-icons">auto_awesome</span>
+                            <span data-i18n="generate_post">投稿を生成</span>
+                        </button>
+                        <button id="clearBtn" class="btn btn-secondary">
+                            <span class="material-icons">clear</span>
+                            <span data-i18n="clear">クリア</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- プレビューセクション -->
+            <section class="preview-section card">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="material-icons">preview</span>
+                        <span data-i18n="preview_title">生成結果プレビュー</span>
+                    </h2>
+                    <div class="preview-actions">
+                        <button id="copyBtn" class="btn btn-outline" disabled>
+                            <span class="material-icons">content_copy</span>
+                            <span data-i18n="copy">コピー</span>
+                        </button>
+                        <button id="downloadBtn" class="btn btn-outline" disabled>
+                            <span class="material-icons">download</span>
+                            <span data-i18n="download">ダウンロード</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="preview-content">
+                    <div id="loadingIndicator" class="loading-indicator" style="display: none;">
+                        <div class="spinner"></div>
+                        <p data-i18n="generating">投稿を生成中...</p>
+                    </div>
+                    
+                    <div id="previewResult" class="preview-result">
+                        <div class="empty-state">
+                            <span class="material-icons">post_add</span>
+                            <p data-i18n="empty_state">生成ボタンを押すと、ここに投稿プレビューが表示されます</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- フッター -->
+        <footer class="footer">
+            <p data-i18n="footer_text">&copy; 2024 Buzz Nyan. Powered by Google Gemini AI.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

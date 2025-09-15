@@ -1,0 +1,38 @@
+{
+  "name": "buzz-nyan",
+  "version": "1.0.0",
+  "description": "AI-powered social media post generation tool",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000",
+    "build": "echo 'No build step required for static site'",
+    "deploy": "echo 'Ready for deployment to static hosting platforms'"
+  },
+  "keywords": [
+    "social-media",
+    "ai",
+    "content-generation",
+    "gemini",
+    "twitter",
+    "threads",
+    "linkedin"
+  ],
+  "author": "Buzz Nyan Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/buzz-nyan.git"
+  },
+  "homepage": "https://buzz-nyan.vercel.app",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

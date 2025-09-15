@@ -1,0 +1,46 @@
+# Instructions: Generate Social Media Thread Posts
+
+Based on the information specified in the `<User Input>` section below, create a series of social media thread posts following the `<Structure and Style Requirements>`.
+
+---
+
+### <User Input>
+
+**1. Main Topic / Key Message:**
+[Example: "Top 5 AI Tools Every Freelancer Should Use"]
+
+**2. Post Purpose / Call to Action (CTA):**
+[Example: "Read the blog article via the link in my profile", "Like and repost this thread", "Share your recommended tools in the comments"]
+
+**3. Tone & Manner:**
+[Example: "Professional and trustworthy as an expert", "Casual and friendly like a friend", "Entertaining with humor"]
+
+**4. Target Audience:**
+[Example: "Beginner web designers", "Marketing professionals", "Office workers looking for side hustles"]
+
+**5. Platform:**
+[X (formerly Twitter) / Threads / LinkedIn]
+
+**6. Number of Posts:**
+[Total number of posts in the thread. Example: 5 posts]
+
+---
+
+### <Structure and Style Requirements>
+
+**1. Overall Structure:**
+* **Post 1 (Hook):** Capture readers' interest and present the benefits of reading the entire thread. Start with hints at the conclusion or pose a question. Use engaging phrases like "Why is ○○?" or "It turns out ○○".
+* **Posts 2~(N-1) (Body):** Explain one key point of the main topic per post in an easy-to-understand manner. For list formats, clearly include numbering (e.g., 1/5). End each post with a sentence that builds anticipation for the next post (e.g., "Next is even more surprising...", "But the most important part is next").
+* **Post N (Conclusion & CTA):** Summarize the entire thread and re-emphasize the key message you wanted to convey. Clearly state the "Call to Action" specified in `<User Input>`.
+
+**2. Style and Expression:**
+* **Readability:** Keep sentences short and use appropriate line breaks and bullet points for visual readability.
+* **Engagement:** Choose words that resonate with your target audience. Use emojis effectively when appropriate, but match the tone and manner.
+* **Hashtags:** Include 3-5 relevant hashtags in the final post.
+* **Character Count:** Strictly adhere to each platform's character limits (especially for X, keep each post within 140 characters).
+
+**3. Output Format:**
+* Number each post in the generated thread clearly ([1/N], [2/N]...) to separate them distinctly.
+* Include exactly one blank line between posts to make it easy for users to copy and paste.
+
+---
